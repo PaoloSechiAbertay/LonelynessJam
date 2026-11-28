@@ -108,19 +108,19 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-        public void SellItem()
-        {
+    public void SellItem()
+    {
         Destroy(nextHoverObject.gameObject);
 
         wallet.walletTotal += hoverText.number;
-        }
+    }
 
 
     public void testPlayer()
     {
         if (nextHoverObject.parent.name == "playerTest" && Input.GetMouseButtonDown(0) && wallet.walletTotal != 0)
         {
-            spawnPlayerText();
+            Message();
             wallet.walletTotal -= 1;
             tokenPaid.Post(gameObject);
         }
@@ -130,13 +130,29 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    /*
+    public void testPlayer()
+    {
+        if (nextHoverObject.parent.name == "playerTest" && Input.GetMouseButtonDown(0) && wallet.walletTotal != 0)
+        {
+            spawnPlayerText("Player");
+            wallet.walletTotal -= 1;
+            tokenPaid.Post(gameObject);
+        }
+        else if (nextHoverObject.parent.name == "playerTest" && Input.GetMouseButtonDown(0) && wallet.walletTotal == 0)
+        {
+            tokenDeclined.Post(gameObject);
+        }
+    }
+    */
+
     public void payToken()
     {
         if (nextHoverObject.parent.name == "PayToken" && Input.GetMouseButtonDown(0) && wallet.walletTotal != 0)
         {
             wallet.walletTotal -= 1;
 
-            spawnAiText();
+            spawnAiText("AI");
             tokenPaid.Post(gameObject);
 
         }
@@ -165,7 +181,7 @@ public class PlayerController : MonoBehaviour
         hoverBackground.gameObject.SetActive(false);
     }
 
-    public void spawnAiText()
+    public void spawnAiText(string text)
     {
         if (!textSpawned)
         {
@@ -193,11 +209,12 @@ public class PlayerController : MonoBehaviour
 
 
             Object textBubblePopup = Instantiate(textBubble, new Vector3(-0.931f, (-6), -4.2f), Quaternion.identity);
+            textBubblePopup.GetComponent<textBubble>().message = text;
             messagePopup.Post(gameObject);
 
         }
     }
-        public void spawnPlayerText()
+    public void spawnPlayerText(string text)
     {
         if (!textSpawned)
         {
@@ -223,8 +240,34 @@ public class PlayerController : MonoBehaviour
             }
 
             Object textBubblePopup = Instantiate(playerTextBubble, new Vector3(2.9f, (-6), -4.2f), Quaternion.identity);
+            textBubblePopup.GetComponent<textBubble>().message = text;
             messagePopup.Post(gameObject);
 
+        }
+    }
+    void Message()
+    {
+        string line = ReadTxtFile.Instance.NextLine();
+        if (line != null)
+        {
+            string[] split = ReadTxtFile.Instance.GetTalker(line);
+
+            switch (split[0])
+            {
+                case "Ai":
+                    spawnAiText(split[1]);
+                    break;
+                case "Player":
+                    spawnPlayerText(split[1]);
+                    break;
+                case "PlayerChoice":
+                    //to implement
+                    Debug.Log("Error: player choices not implenented yet");
+                    break;
+                default:
+                    Debug.Log("Error: incorrect user code; " + split[0]);
+                    break;
+            }
         }
     }
 }

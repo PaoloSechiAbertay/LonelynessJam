@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class ReadTxtFile : MonoBehaviour
 {
-    public static ReadTxtFile Instance {  get; private set; }
+    public static ReadTxtFile Instance { get; private set; }
 
     [SerializeField] private string filepath;
     private int lineIndex = 0;
@@ -24,7 +24,7 @@ public class ReadTxtFile : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     private string GetLineAtIndex(int index)
@@ -35,12 +35,21 @@ public class ReadTxtFile : MonoBehaviour
         {
             return lines[index];
         }
-        else { return "ERROR: NO LINES LEFT"; }
+        else 
+        { Debug.Log( "ERROR: NO LINES LEFT");
+            return null;
+        }
     }
 
     public string NextLine()
     {
-        lineIndex ++;
-        return GetLineAtIndex(lineIndex);
+        string line = GetLineAtIndex(lineIndex);
+        lineIndex++;
+        return line;
+    }
+
+    public string[] GetTalker(string line)
+    {
+        return line.Split('%');
     }
 }

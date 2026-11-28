@@ -1,12 +1,12 @@
-ahhhhh
-2
-3
-4
-5
-6
-7
-8
-9
-10
-and the last one
+Player%ahhhhh
+Ai%2
+Player%3
+Ai%4
+Ai%5
+Player%6
+ahahha%7
+PlayerChoice%8
+Ai%9
+Ai%10
+Player%and the last one
 

@@ -35,7 +35,7 @@ public class hidePayToken : MonoBehaviour
     {
 
         GameObject[] gameObjectArray = GameObject.FindGameObjectsWithTag("Sellable");
-        Debug.Log(gameObjectArray.Length);
+        //Debug.Log(gameObjectArray.Length);
         wwiseController.Amb_Rand_Volume.SetGlobalValue(gameObjectArray.Length);
         
     }
