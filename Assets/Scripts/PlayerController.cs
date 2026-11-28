@@ -250,7 +250,7 @@ public class PlayerController : MonoBehaviour
         string line = ReadTxtFile.Instance.NextLine();
         if (line != null)
         {
-            string[] split = ReadTxtFile.Instance.GetTalker(line);
+            string[] split = ReadTxtFile.Instance.SplitLineCodes(line);
 
             switch (split[0])
             {
@@ -263,11 +263,17 @@ public class PlayerController : MonoBehaviour
                 case "PlayerChoice":
                     //to implement
                     Debug.Log("Error: player choices not implenented yet");
+                    spawnPlayerText("Error: Choices Unavailable; " + split[1]);
                     break;
                 default:
                     Debug.Log("Error: incorrect user code; " + split[0]);
+                    spawnPlayerText("Error: Wrong User Code");
                     break;
             }
+        }
+        else
+        {
+            spawnPlayerText("Error: Ran Out of Script");
         }
     }
 }

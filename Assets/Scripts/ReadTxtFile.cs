@@ -48,7 +48,13 @@ public class ReadTxtFile : MonoBehaviour
         return line;
     }
 
-    public string[] GetTalker(string line)
+    public string GetLine()
+    {
+        string line = GetLineAtIndex(lineIndex);
+        return line;
+    }
+
+    public string[] SplitLineCodes(string line)
     {
         return line.Split('%');
     }

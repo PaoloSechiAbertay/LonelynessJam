@@ -5,7 +5,7 @@ public class textBubble : MonoBehaviour
 {
 
     public TMP_Text textBubbleWords;
-    public string message;
+    public string message = "Unset Text";
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
