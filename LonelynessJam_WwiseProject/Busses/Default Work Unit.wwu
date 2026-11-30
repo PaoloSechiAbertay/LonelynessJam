@@ -34,6 +34,11 @@
 							<PropertyList>
 								<Property Name="Color" Type="int16" Value="1"/>
 								<Property Name="OverrideColor" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-12</Value>
+									</ValueList>
+								</Property>
 							</PropertyList>
 						</Bus>
 						<Bus Name="Dialouge" ID="{F433797C-4826-435E-B196-5795447290B7}">

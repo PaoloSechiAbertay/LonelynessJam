@@ -2259,7 +2259,7 @@ MonoBehaviour:
   testsound1:
     idInternal: 0
     valueGuidInternal: 
-    WwiseObjectReference: {fileID: 11400000, guid: cf20064debe95a042b0d9db848bbe76f, type: 2}
+    WwiseObjectReference: {fileID: 11400000, guid: 6ebe00c5465ba2d41b0ec6ffaa925f58, type: 2}
   triggerbox1: {fileID: 1289252867}
   triggerbox2: {fileID: 47940550}
   playerController: {fileID: 1437722991}
