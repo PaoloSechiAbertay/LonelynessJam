@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{9F4C88F0-C7BC-4DE2-B422-DDB2E8F0DAAD}",
     "Language": "SFX",
-    "Hash": "{3A2741B7-6568-B163-DC68-1D1B9B14CB3A}",
+    "Hash": "{7894B61D-FCA9-8B7A-69B7-F617378FD6A4}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\meow",
     "ShortName": "meow",
     "Path": "meow.bnk",
@@ -569,6 +569,6 @@
     ]
    }
   ],
-  "FileHash": "{EE9A6214-F542-F320-61C3-F6F4A82EFEDD}"
+  "FileHash": "{8C47019F-45AC-82B2-DEEC-55E6AD8E660A}"
  }
 }
