@@ -42,6 +42,12 @@ public class PlayerController : MonoBehaviour
     {
         GameObject[] gameObjectArray = GameObject.FindGameObjectsWithTag("Sellable");
         
+
+        //start of the game script 
+        for (int i = 0; i < 4; i++)
+        {
+            Message();
+        }
     }
 
     // Update is called once per frame

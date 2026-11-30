@@ -5,7 +5,7 @@ Ai%4
 Ai%5
 Player%6
 ahahha%7
-PlayerChoice%8
+PlayerChoice%8%eight
 Ai%9
 Ai%10
 Player%and the last one
