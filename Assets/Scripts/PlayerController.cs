@@ -69,7 +69,6 @@ public class PlayerController : MonoBehaviour
         testPlayer();
     }
 
-
     void pointAndClick()
     {
         //Getting the Co-ords of the mousePosition in game

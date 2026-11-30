@@ -135,15 +135,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
   m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
+  m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -196,6 +196,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   textBubbleWords: {fileID: 832768179092007712}
+  message: Unset Text
 --- !u!1 &6226088239369005808
 GameObject:
   m_ObjectHideFlags: 0
@@ -222,14 +223,14 @@ RectTransform:
   m_GameObject: {fileID: 6226088239369005808}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 1.6}
-  m_LocalScale: {x: 20.31913, y: 5.4548, z: 5.4548}
+  m_LocalScale: {x: 21.538277, y: 5.6729918, z: 5.4548}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7559816546171658615}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1.1, y: 0.6}
+  m_AnchoredPosition: {x: 0.18, y: 0.25}
   m_SizeDelta: {x: 1, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &4380978236291740989

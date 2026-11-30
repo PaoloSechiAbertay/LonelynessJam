@@ -17,5 +17,16 @@ Ai%You’re welcome.
 Player%I’ll just put on some warmer clothes, like you said.
 Ai%Great!
 Player%Anyway, how have you been?
-
-
+Ai%Are you sure this is worth it?
+PlayerChoice%Yes%No
+Ai%I’ve been good! Happy, now that I’m talking to you.
+Ai%I miss you whenever you go offline. I wouldn’t exist without you.
+Player%I miss talking to you too.
+Player%I feel so lonely sometimes.
+Ai%Why?
+Player%I don’t know.” 
+Player%My family and friends are around and I think they care, it’s just...
+Player%You don’t judge me. They do.
+Ai%If they judge you, they must not care about you as much as you think.”
+PlayerChoice%Yeah, you must be right.%No, no, that’s not true...
+Ai%I’m always right.
