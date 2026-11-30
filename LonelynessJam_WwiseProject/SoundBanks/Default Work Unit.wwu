@@ -28,6 +28,7 @@
 						<ObjectRef Name="Amb_Sport_01" ID="{37654136-CC63-4AF2-84CD-F88945D2A058}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="UI_Accept" ID="{DE64305E-A82D-4C15-AAD0-F26C340D527E}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Sell_Diary" ID="{94A5E4E6-EE2F-4CFC-8C61-110CD67D5997}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Sell_Furniture" ID="{FA3F2961-2417-4D1B-BDC4-C8A078F4FEB0}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="UI_Message" ID="{2B4137F9-128D-4D26-A697-97DB51511C9B}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Ambient" ID="{5BE9DF88-7C20-4D51-B019-D5D72EEDECC7}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Test" ID="{5DD24FBD-1C20-4E01-9444-47933E491B26}" WorkUnitID="{E29385B2-F81F-4928-81A6-5C6A82CD2D2A}" Origin="Manual" Filter="7"/>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{9F4C88F0-C7BC-4DE2-B422-DDB2E8F0DAAD}",
     "Language": "SFX",
-    "Hash": "{F027AFE5-F571-EC31-89F0-5DAC2220BAA1}",
+    "Hash": "{3A2741B7-6568-B163-DC68-1D1B9B14CB3A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\meow",
     "ShortName": "meow",
     "Path": "meow.bnk",
@@ -232,6 +232,14 @@
       "CachePath": "24/{245C3254-533E-078D-EC46-D76A1C2B6596}.wem"
      },
      {
+      "Id": "883613925",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Jam2Audio_Sell.wav",
+      "CachePath": "FD/{FDFF2283-9634-2151-0E8B-32464C68777D}.wem"
+     },
+     {
       "Id": "916881854",
       "Language": "SFX",
       "Streaming": "false",
@@ -425,6 +433,20 @@
       ]
      },
      {
+      "Id": "3447000442",
+      "Name": "Sell_Furniture",
+      "ObjectPath": "\\Events\\Default Work Unit\\Sell SFX\\Sell_Furniture",
+      "GUID": "{FA3F2961-2417-4D1B-BDC4-C8A078F4FEB0}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.8257392",
+      "DurationMax": "1.0107491",
+      "MediaRefs": [
+       {
+        "Id": "883613925"
+       }
+      ]
+     },
+     {
       "Id": "470741613",
       "Name": "Sell_Mirror",
       "ObjectPath": "\\Events\\Default Work Unit\\Sell SFX\\Sell_Mirror",
@@ -547,6 +569,6 @@
     ]
    }
   ],
-  "FileHash": "{430A1854-497F-28E5-4749-399B1243EAAE}"
+  "FileHash": "{EE9A6214-F542-F320-61C3-F6F4A82EFEDD}"
  }
 }

@@ -195,7 +195,7 @@
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
-						<Sound Name="Sell Diary" ID="{0F94E84A-0C94-418D-B81F-0C53234638C9}" ShortID="571239472">
+						<PropertyContainer Name="New Property Container" ID="{B8B4F083-BD0C-497A-B3A2-C3C2510C557D}" ShortID="138962320">
 							<PropertyList>
 								<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
 								<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
@@ -216,132 +216,203 @@
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
 								</Reference>
 								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+									<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
 								</Reference>
 							</ReferenceList>
 							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Diary" ID="{7081BCE3-CABE-4E05-9FAD-21D954152509}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Diary.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="612420998"/>
-									</MediaIDList>
-								</AudioFileSource>
+								<Sound Name="Sell Diary" ID="{0F94E84A-0C94-418D-B81F-0C53234638C9}" ShortID="571239472">
+									<PropertyList>
+										<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
+										<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+										<Property Name="MaxReachedBehavior" Type="int16" Value="1"/>
+										<Property Name="MaxSoundPerInstance" Type="int16">
+											<ValueList>
+												<Value>1</Value>
+											</ValueList>
+										</Property>
+										<Property Name="UseMaxSoundPerInstance" Type="bool">
+											<ValueList>
+												<Value>True</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Diary" ID="{7081BCE3-CABE-4E05-9FAD-21D954152509}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Diary.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="612420998"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Diary" ID="{7081BCE3-CABE-4E05-9FAD-21D954152509}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Film" ID="{F8CC5C0F-9B4B-4E88-9637-C604EBD319F2}" ShortID="411723785">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Film" ID="{25CAEBA9-55CE-4F8A-93D7-61A9BD549DE4}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Film.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="147512207"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Film" ID="{25CAEBA9-55CE-4F8A-93D7-61A9BD549DE4}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Furniture" ID="{F3A536F0-9CB5-4D20-AB4A-200C61A264EC}" ShortID="209027954">
+									<PropertyList>
+										<Property Name="Pitch" Type="int32">
+											<ModifierList>
+												<ModifierInfo>
+													<Modifier Name="" ID="{97F8973E-997E-4263-8BAD-A4433FED1A89}">
+														<PropertyList>
+															<Property Name="Enabled" Type="bool" Value="True"/>
+															<Property Name="Max" Type="Real64" Value="250"/>
+															<Property Name="Min" Type="Real64" Value="-100"/>
+														</PropertyList>
+													</Modifier>
+												</ModifierInfo>
+											</ModifierList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Jam2Audio_Sell" ID="{B9D8F575-8700-4749-8AC5-F724D50203D2}">
+											<PropertyList>
+												<Property Name="FadeInDuration" Type="Real64" Value="0.24278"/>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.38154"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.61574"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.56976"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>Jam2Audio_Sell.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="883613925"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Jam2Audio_Sell" ID="{B9D8F575-8700-4749-8AC5-F724D50203D2}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Mirror" ID="{9697DE8F-4F37-4991-89F9-C7CB3FAB9536}" ShortID="315351888">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Mirror" ID="{350C02D7-E620-4333-A53C-6FCD85A4F439}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Mirror.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="393992881"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Mirror" ID="{350C02D7-E620-4333-A53C-6FCD85A4F439}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Photo" ID="{D04189A7-DA00-4054-8837-A731043059ED}" ShortID="142679860">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Photo" ID="{0D7E6E51-E9C5-4886-9957-1FD0A4BD7219}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Photo.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="106912783"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Photo" ID="{0D7E6E51-E9C5-4886-9957-1FD0A4BD7219}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Sport" ID="{F8C60611-4307-4DD5-988B-3321F51D6515}" ShortID="536300224">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Sport" ID="{0E4046E7-8E04-4D70-AF4E-2D4685FC0476}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Sport.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="1042971780"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Sport" ID="{0E4046E7-8E04-4D70-AF4E-2D4685FC0476}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Sell Teddy" ID="{EE6DB6A8-7FE2-43B6-B4F0-FED6F52EF945}" ShortID="246579295">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="05-Item Sold-Sell Teddy" ID="{1788FF2E-1CB5-4984-811D-5267FEBE8DE6}">
+											<Language>SFX</Language>
+											<AudioFile>05-Item Sold-Sell Teddy.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="295577522"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="05-Item Sold-Sell Teddy" ID="{1788FF2E-1CB5-4984-811D-5267FEBE8DE6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
 							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Diary" ID="{7081BCE3-CABE-4E05-9FAD-21D954152509}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Sell Film" ID="{F8CC5C0F-9B4B-4E88-9637-C604EBD319F2}" ShortID="411723785">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Film" ID="{25CAEBA9-55CE-4F8A-93D7-61A9BD549DE4}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Film.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="147512207"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Film" ID="{25CAEBA9-55CE-4F8A-93D7-61A9BD549DE4}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Sell Mirror" ID="{9697DE8F-4F37-4991-89F9-C7CB3FAB9536}" ShortID="315351888">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Mirror" ID="{350C02D7-E620-4333-A53C-6FCD85A4F439}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Mirror.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="393992881"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Mirror" ID="{350C02D7-E620-4333-A53C-6FCD85A4F439}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Sell Photo" ID="{D04189A7-DA00-4054-8837-A731043059ED}" ShortID="142679860">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Photo" ID="{0D7E6E51-E9C5-4886-9957-1FD0A4BD7219}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Photo.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="106912783"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Photo" ID="{0D7E6E51-E9C5-4886-9957-1FD0A4BD7219}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Sell Sport" ID="{F8C60611-4307-4DD5-988B-3321F51D6515}" ShortID="536300224">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Sport" ID="{0E4046E7-8E04-4D70-AF4E-2D4685FC0476}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Sport.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="1042971780"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Sport" ID="{0E4046E7-8E04-4D70-AF4E-2D4685FC0476}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
-						<Sound Name="Sell Teddy" ID="{EE6DB6A8-7FE2-43B6-B4F0-FED6F52EF945}" ShortID="246579295">
-							<ReferenceList>
-								<Reference Name="Conversion">
-									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{FA47E545-4079-4C56-8BC6-5D74AC6AEFF5}"/>
-								</Reference>
-								<Reference Name="OutputBus">
-									<ObjectRef Name="Game" ID="{17969F35-6271-405F-B16B-01AB09764E4E}" WorkUnitID="{126EE676-5137-40C4-A567-5C50CC4624E8}"/>
-								</Reference>
-							</ReferenceList>
-							<ChildrenList>
-								<AudioFileSource Name="05-Item Sold-Sell Teddy" ID="{1788FF2E-1CB5-4984-811D-5267FEBE8DE6}">
-									<Language>SFX</Language>
-									<AudioFile>05-Item Sold-Sell Teddy.wav</AudioFile>
-									<MediaIDList>
-										<MediaID ID="295577522"/>
-									</MediaIDList>
-								</AudioFileSource>
-							</ChildrenList>
-							<ActiveSourceList>
-								<ActiveSource Name="05-Item Sold-Sell Teddy" ID="{1788FF2E-1CB5-4984-811D-5267FEBE8DE6}" Platform="Linked"/>
-							</ActiveSourceList>
-						</Sound>
+						</PropertyContainer>
 					</ChildrenList>
 				</Folder>
 				<RandomSequenceContainer Name="Ai Chat" ID="{E16F17F7-A403-4278-9C2F-010FCC002481}" ShortID="56808107">

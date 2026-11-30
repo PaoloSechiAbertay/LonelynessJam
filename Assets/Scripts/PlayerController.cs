@@ -31,6 +31,12 @@ public class PlayerController : MonoBehaviour
     public AK.Wwise.Event tokenDeclined;
     public AK.Wwise.Event messagePopup;
 
+    public AK.Wwise.Event sellFurniture;
+    public AK.Wwise.Event sellTeddy;
+    public AK.Wwise.Event sellPoster;
+    public AK.Wwise.Event sellPhoto;
+    public AK.Wwise.Event sellSports;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public void Start()
     {
@@ -112,6 +118,27 @@ public class PlayerController : MonoBehaviour
     {
         Destroy(nextHoverObject.gameObject);
 
+        if (nextHoverObject.gameObject.name == "Furniture")
+        {
+            sellFurniture.Post(gameObject);
+        }
+        else if (nextHoverObject.gameObject.name == "Teddy")
+        {
+            sellTeddy.Post(gameObject);
+        }
+        else if (nextHoverObject.gameObject.name == "Poster")
+        {
+            sellPoster.Post(gameObject);
+        }
+        else if (nextHoverObject.gameObject.name == "Sports")
+        {
+            sellSports.Post(gameObject);
+        }
+        else if (nextHoverObject.gameObject.name == "Photo")
+        {
+            sellPhoto.Post(gameObject);
+        }
+
         wallet.walletTotal += hoverText.number;
     }
 
@@ -185,7 +212,7 @@ public class PlayerController : MonoBehaviour
     {
         if (!textSpawned)
         {
-            Instantiate(textBubble, new Vector3(-0.931f, -6, -4.2f), Quaternion.identity);
+            Instantiate(textBubble, new Vector3(-0.931f, -6, -6.2f), Quaternion.identity);
             textSpawned = true;
         }
         else
@@ -208,7 +235,7 @@ public class PlayerController : MonoBehaviour
 
 
 
-            Object textBubblePopup = Instantiate(textBubble, new Vector3(-0.931f, (-6), -4.2f), Quaternion.identity);
+            Object textBubblePopup = Instantiate(textBubble, new Vector3(-0.931f, (-6), -6.2f), Quaternion.identity);
             textBubblePopup.GetComponent<textBubble>().message = text;
             messagePopup.Post(gameObject);
 
@@ -218,7 +245,7 @@ public class PlayerController : MonoBehaviour
     {
         if (!textSpawned)
         {
-            Instantiate(playerTextBubble, new Vector3(2.9f, -6, -4.2f), Quaternion.identity);
+            Instantiate(playerTextBubble, new Vector3(2.9f, -6, -6.2f), Quaternion.identity);
             textSpawned = true;
         }
         else
@@ -239,7 +266,7 @@ public class PlayerController : MonoBehaviour
                 Debug.Log("destroyed");
             }
 
-            Object textBubblePopup = Instantiate(playerTextBubble, new Vector3(2.9f, (-6), -4.2f), Quaternion.identity);
+            Object textBubblePopup = Instantiate(playerTextBubble, new Vector3(2.9f, (-6), -6.2f), Quaternion.identity);
             textBubblePopup.GetComponent<textBubble>().message = text;
             messagePopup.Post(gameObject);
 

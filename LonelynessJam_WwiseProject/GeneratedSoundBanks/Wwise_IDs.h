@@ -24,6 +24,7 @@ namespace AK
         static const AkUniqueID PLAY_WOOSH = 1725216094U;
         static const AkUniqueID SELL_DIARY = 1066837341U;
         static const AkUniqueID SELL_FILM = 2352105390U;
+        static const AkUniqueID SELL_FURNITURE = 3447000442U;
         static const AkUniqueID SELL_MIRROR = 470741613U;
         static const AkUniqueID SELL_PHOTO = 3341752616U;
         static const AkUniqueID SELL_SPORT = 108378706U;
