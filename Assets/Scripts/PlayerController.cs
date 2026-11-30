@@ -289,15 +289,18 @@ public class PlayerController : MonoBehaviour
             switch (split[0])
             {
                 case "Ai":
-                    spawnAiText(split[1]);
+                    spawnAiText(split[2]);
+                    AiFace(split[1]);
                     break;
                 case "Player":
-                    spawnPlayerText(split[1]);
+                    spawnPlayerText(split[2]);
+                    AiFace(split[1]);
                     break;
                 case "PlayerChoice":
                     //to implement
                     Debug.Log("Error: player choices not implenented yet");
-                    spawnPlayerText("Error: Choices Unavailable; " + split[1]);
+                    spawnPlayerText("Error: Choices Unavailable; " + split[2]);
+                    AiFace(split[1]);
                     break;
                 default:
                     Debug.Log("Error: incorrect user code; " + split[0]);
@@ -308,6 +311,30 @@ public class PlayerController : MonoBehaviour
         else
         {
             spawnPlayerText("Error: Ran Out of Script");
+        }
+    }
+
+    void AiFace(string Aicode)
+    {
+        switch (Aicode)
+        {
+            case "Kawai_Happy":
+                break;
+            case "Thinking_Judgmental":
+                break;
+            case "Trollface":
+                break;
+            case "Holds_Laughter":
+                break;
+            case "Npc_Holdout":
+                break;
+            case "Finger_Up":
+                break;
+            case "NPC":
+                break;
+            default:
+                Debug.Log("Error: incorrect user code; " + Aicode);
+                break;
         }
     }
 }

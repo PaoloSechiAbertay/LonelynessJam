@@ -1,32 +1,31 @@
-Ai%What have you done so far today?
-Player%Not much.
-Player%Had dinner.
-Ai%What did you have for dinner?
-Player%Instant noodles. They were kind of bland, but not bad I suppose.
-Ai%You had that for dinner yesterday; you should try eating something else.
-Player%It’s cold. Heating isn’t working.
-Ai%Why isn’t it working?” 
-PlayerChoice%Dunno. Boiler is busted or something.%Didn’t pay this month's bill.
-Ai%Response, same for both options 
-Ai%Oh, that’s no good. Make sure to wear something warm.
-Player%I don’t know if I should ask someone for help, I don’t want to bother them.
-Ai%There is no need to ask anyone if you don’t want to bother them. It’s a minor issue. I can offer advice if you need some.” 
-Player%Okay, you’re right.
-Player%Thank you. 
-Ai%You’re welcome.
-Player%I’ll just put on some warmer clothes, like you said.
-Ai%Great!
-Player%Anyway, how have you been?
-Ai%Are you sure this is worth it?
-PlayerChoice%Yes%No
-Ai%I’ve been good! Happy, now that I’m talking to you.
-Ai%I miss you whenever you go offline. I wouldn’t exist without you.
-Player%I miss talking to you too.
-Player%I feel so lonely sometimes.
-Ai%Why?
-Player%I don’t know.” 
-Player%My family and friends are around and I think they care, it’s just...
-Player%You don’t judge me. They do.
-Ai%If they judge you, they must not care about you as much as you think.”
-PlayerChoice%Yeah, you must be right.%No, no, that’s not true...
-Ai%I’m always right.
+Ai%NPC%What have you done so far today?
+Player%NPC%Not much.
+Player%NPC%Had dinner.
+Ai%NPC%What did you have for dinner?
+Player%NPC%Instant noodles. They were kind of bland, but not bad I suppose.
+Ai%NPC%You had that for dinner yesterday; you should try eating something else.
+Player%NPC%It’s cold. Heating isn’t working.
+Ai%NPC%Why isn’t it working?” 
+PlayerChoice%NPC%Dunno. Boiler is busted or something.%Didn’t pay this month's bill.
+Ai%NPC%Oh, that’s no good. Make sure to wear something warm.
+Player%NPC%I don’t know if I should ask someone for help, I don’t want to bother them.
+Ai%NPC%There is no need to ask anyone if you don’t want to bother them. It’s a minor issue. I can offer advice if you need some.” 
+Player%NPC%Okay, you’re right.
+Player%NPC%Thank you. 
+Ai%NPC%You’re welcome.
+Player%NPC%I’ll just put on some warmer clothes, like you said.
+Ai%NPC%Great!
+Player%NPC%Anyway, how have you been?
+Ai%NPC%Are you sure this is worth it?
+PlayerChoice%NPC%Yes%No
+Ai%NPC%I’ve been good! Happy, now that I’m talking to you.
+Ai%NPC%I miss you whenever you go offline. I wouldn’t exist without you.
+Player%NPC%I miss talking to you too.
+Player%NPC%I feel so lonely sometimes.
+Ai%NPC%Why?
+Player%NPC%I don’t know.” 
+Player%NPC%My family and friends are around and I think they care, it’s just...
+Player%NPC%You don’t judge me. They do.
+Ai%NPC%If they judge you, they must not care about you as much as you think.”
+PlayerChoice%NPC%Yeah, you must be right.%No, no, that’s not true...
+Ai%NPC%I’m always right.
