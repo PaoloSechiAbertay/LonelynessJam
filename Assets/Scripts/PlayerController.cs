@@ -5,6 +5,7 @@ using Unity.VisualScripting;
 using UnityEditor.Build;
 using UnityEngine;
 using UnityEngine.Rendering;
+using static UnityEngine.Rendering.DebugUI;
 
 public class PlayerController : MonoBehaviour
 {
@@ -64,7 +65,7 @@ public class PlayerController : MonoBehaviour
             mouseDown = false;
         }
 
-        payToken();
+        //payToken();
         testPlayer();
     }
 
@@ -159,6 +160,7 @@ public class PlayerController : MonoBehaviour
         }
         else if (nextHoverObject.parent.name == "playerTest" && Input.GetMouseButtonDown(0) && wallet.walletTotal == 0)
         {
+            spawnAiText("Access restricted.Please give up something of value to continue chatting.");
             tokenDeclined.Post(gameObject);
         }
     }

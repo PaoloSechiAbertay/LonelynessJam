@@ -15,19 +15,22 @@ public class hoverText : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (playerController.nextHoverObject.transform.parent.tag == "price1")
+        if (playerController.nextHoverObject.transform.parent.tag != null)
         {
-            number = 2;
-        }
+            if (playerController.nextHoverObject.transform.parent.tag == "price1")
+            {
+                number = 2;
+            }
 
-        if (playerController.nextHoverObject.transform.parent.tag == "price2")
-        {
-            number = 4;
-        }
+            if (playerController.nextHoverObject.transform.parent.tag == "price2")
+            {
+                number = 4;
+            }
 
-        if (playerController.nextHoverObject.transform.parent.tag == "price3")
-        {
-            number = 8;
+            if (playerController.nextHoverObject.transform.parent.tag == "price3")
+            {
+                number = 8;
+            }
         }
     }
 }

@@ -1,12 +1,21 @@
-Player%Text and Stuff
-Ai%2
-Player%3
-Ai%4
-Ai%5
-Player%6
-ahahha%7
-PlayerChoice%8%eight
-Ai%9
-Ai%10
-Player%and the last one
+Ai%What have you done so far today?
+Player%Not much.
+Player%Had dinner.
+Ai%What did you have for dinner?
+Player%Instant noodles. They were kind of bland, but not bad I suppose.
+Ai%You had that for dinner yesterday; you should try eating something else.
+Player%It’s cold. Heating isn’t working.
+Ai%Why isn’t it working?” 
+PlayerChoice%Dunno. Boiler is busted or something.%Didn’t pay this month's bill.
+Ai%Response, same for both options 
+Ai%Oh, that’s no good. Make sure to wear something warm.
+Player%I don’t know if I should ask someone for help, I don’t want to bother them.
+Ai%There is no need to ask anyone if you don’t want to bother them. It’s a minor issue. I can offer advice if you need some.” 
+Player%Okay, you’re right.
+Player%Thank you. 
+Ai%You’re welcome.
+Player%I’ll just put on some warmer clothes, like you said.
+Ai%Great!
+Player%Anyway, how have you been?
+
 
