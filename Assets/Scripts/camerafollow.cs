@@ -37,6 +37,7 @@ public class camerafollow : MonoBehaviour
 
         if (playerController.nextHoverObject.name == "CameraTriggerbox")
         {
+            testsound1.Post(gameObject);
             transform.position = new Vector3(0, -5, -10);
             triggerbox1.SetActive(false);
             triggerbox2.SetActive(true);
@@ -53,6 +54,7 @@ public class camerafollow : MonoBehaviour
 
         if (playerController.nextHoverObject.name == "CameraTriggerbox 2")
         {
+            testsound1.Post(gameObject);
             transform.position = new Vector3(0, 2.55f, -10);
             triggerbox1.SetActive(true);
             triggerbox2.SetActive(false);
